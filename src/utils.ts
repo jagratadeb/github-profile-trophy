@@ -51,9 +51,9 @@ export function abridgeScore(score: number): string {
 const HOUR_IN_MILLISECONDS = 60 * 60 * 1000;
 
 export const CONSTANTS = {
-  CACHE_MAX_AGE: 86400, // 24 hours
-  CDN_CACHE_MAX_AGE: 86400, // 24 hours for CDN edge cache
-  STALE_WHILE_REVALIDATE: 604800, // 7 days - serve stale while revalidating
+  CACHE_MAX_AGE: 43200, // 12 hours
+  CDN_CACHE_MAX_AGE: 43200, // 12 hours for CDN edge cache
+  STALE_WHILE_REVALIDATE: 302400, // 3.5 days - serve stale while revalidating
   DEFAULT_PANEL_SIZE: 110,
   DEFAULT_MAX_COLUMN: 8,
   DEFAULT_MAX_ROW: 3,
@@ -63,8 +63,8 @@ export const CONSTANTS = {
   DEFAULT_NO_FRAME: false,
   DEFAULT_GITHUB_API: "https://api.github.com/graphql",
   DEFAULT_GITHUB_RETRY_DELAY: 500,
-  REVALIDATE_TIME: HOUR_IN_MILLISECONDS * 6,
-  REDIS_TTL: HOUR_IN_MILLISECONDS * 4,
+  REVALIDATE_TIME: HOUR_IN_MILLISECONDS * 3,
+  REDIS_TTL: HOUR_IN_MILLISECONDS * 2,
 };
 
 export enum RANK {
